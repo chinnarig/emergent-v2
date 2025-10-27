@@ -88,9 +88,11 @@ const Navbar = () => {
             {/* <Link href="/resources" className="block py-2 text-gray-700 hover:text-gray-900">
               Resources
             </Link> */}
-            <Button className="w-full mt-4 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white">
-              Contact Sales
-            </Button>
+            <Link href="/contact-sales">
+              <Button className="w-full mt-4 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white">
+                Contact Sales
+              </Button>
+            </Link>
           </div>
         </div>
       )}
