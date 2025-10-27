@@ -80,6 +80,9 @@ const Navbar = () => {
             <Link href="/pricing" className="block py-2 text-gray-700 hover:text-gray-900">
               Pricing
             </Link>
+            <Link href="/help-center" className="block py-2 text-gray-700 hover:text-gray-900">
+              Help Center
+            </Link>
             <Link href="/resources" className="block py-2 text-gray-700 hover:text-gray-900">
               Resources
             </Link>
