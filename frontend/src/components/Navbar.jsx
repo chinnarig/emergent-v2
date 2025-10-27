@@ -48,7 +48,7 @@ const Navbar = () => {
           <div className="hidden md:block">
             <Link href="/contact-sales">
               <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white">
-                Contact Sales
+                Request a Demo
               </Button>
             </Link>
           </div>
