@@ -26,40 +26,18 @@ const Navbar = () => {
             <Link href="/" className="text-gray-700 hover:text-gray-900 transition-colors">
               Home
             </Link>
-            <div className="relative group">
-              <button className="flex items-center space-x-1 text-gray-700 hover:text-gray-900 transition-colors">
-                <span>Solutions</span>
-                <ChevronDown className="w-4 h-4" />
-              </button>
-              <div className="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                <div className="py-2">
-                  <a href="#solutions" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Customer Support</a>
-                  <a href="#solutions" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Sales & Leads</a>
-                  <a href="#solutions" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Scheduling</a>
-                  <a href="#solutions" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Survey & Feedback</a>
-                </div>
-              </div>
-            </div>
-            <a href="#integrations" className="text-gray-700 hover:text-gray-900 transition-colors">
+            <Link href="/solutions" className="text-gray-700 hover:text-gray-900 transition-colors">
+              Solutions
+            </Link>
+            <Link href="/integrations" className="text-gray-700 hover:text-gray-900 transition-colors">
               Integrations
-            </a>
-            <a href="#pricing" className="text-gray-700 hover:text-gray-900 transition-colors">
+            </Link>
+            <Link href="/pricing" className="text-gray-700 hover:text-gray-900 transition-colors">
               Pricing
-            </a>
-            <div className="relative group">
-              <button className="flex items-center space-x-1 text-gray-700 hover:text-gray-900 transition-colors">
-                <span>Resources</span>
-                <ChevronDown className="w-4 h-4" />
-              </button>
-              <div className="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                <div className="py-2">
-                  <a href="#faqs" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">FAQs</a>
-                  <a href="#testimonials" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Testimonials</a>
-                  <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Documentation</a>
-                  <a href="#" className="block px-4 py-2 text-gray-700 hover:bg-gray-50">Blog</a>
-                </div>
-              </div>
-            </div>
+            </Link>
+            <Link href="/resources" className="text-gray-700 hover:text-gray-900 transition-colors">
+              Resources
+            </Link>
           </div>
 
           {/* CTA Button */}
