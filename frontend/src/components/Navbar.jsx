@@ -68,6 +68,9 @@ const Navbar = () => {
             <Link href="/solutions" className="block py-2 text-gray-700 hover:text-gray-900">
               Solutions
             </Link>
+            <Link href="/how-it-works" className="block py-2 text-gray-700 hover:text-gray-900">
+              How It Works
+            </Link>
             <Link href="/integrations" className="block py-2 text-gray-700 hover:text-gray-900">
               Integrations
             </Link>
