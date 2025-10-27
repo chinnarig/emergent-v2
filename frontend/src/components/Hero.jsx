@@ -85,10 +85,10 @@ const Hero = () => {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <span className="text-sm text-gray-600">Success Rate</span>
-                    <span className="text-2xl font-bold text-purple-600">95.2%</span>
+                    <span className="text-2xl font-bold text-purple-600">99%</span>
                   </div>
                   <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
-                    <div className="h-full w-[95%] bg-gradient-to-r from-purple-600 to-blue-600 rounded-full"></div>
+                    <div className="h-full w-[99%] bg-gradient-to-r from-purple-600 to-blue-600 rounded-full"></div>
                   </div>
                   
                   <div className="grid grid-cols-3 gap-4 mt-6">
