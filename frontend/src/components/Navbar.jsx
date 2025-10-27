@@ -64,42 +64,18 @@ const Navbar = () => {
             <Link href="/" className="block py-2 text-gray-700 hover:text-gray-900">
               Home
             </Link>
-            <button
-              onClick={() => setSolutionsOpen(!solutionsOpen)}
-              className="flex items-center justify-between w-full py-2 text-gray-700 hover:text-gray-900"
-            >
-              <span>Solutions</span>
-              <ChevronDown className={`w-4 h-4 transition-transform ${solutionsOpen ? 'rotate-180' : ''}`} />
-            </button>
-            {solutionsOpen && (
-              <div className="pl-4 space-y-2">
-                <a href="#solutions" className="block py-1 text-gray-600">Customer Support</a>
-                <a href="#solutions" className="block py-1 text-gray-600">Sales & Leads</a>
-                <a href="#solutions" className="block py-1 text-gray-600">Scheduling</a>
-                <a href="#solutions" className="block py-1 text-gray-600">Survey & Feedback</a>
-              </div>
-            )}
-            <a href="#integrations" className="block py-2 text-gray-700 hover:text-gray-900">
+            <Link href="/solutions" className="block py-2 text-gray-700 hover:text-gray-900">
+              Solutions
+            </Link>
+            <Link href="/integrations" className="block py-2 text-gray-700 hover:text-gray-900">
               Integrations
-            </a>
-            <a href="#pricing" className="block py-2 text-gray-700 hover:text-gray-900">
+            </Link>
+            <Link href="/pricing" className="block py-2 text-gray-700 hover:text-gray-900">
               Pricing
-            </a>
-            <button
-              onClick={() => setResourcesOpen(!resourcesOpen)}
-              className="flex items-center justify-between w-full py-2 text-gray-700 hover:text-gray-900"
-            >
-              <span>Resources</span>
-              <ChevronDown className={`w-4 h-4 transition-transform ${resourcesOpen ? 'rotate-180' : ''}`} />
-            </button>
-            {resourcesOpen && (
-              <div className="pl-4 space-y-2">
-                <a href="#faqs" className="block py-1 text-gray-600">FAQs</a>
-                <a href="#testimonials" className="block py-1 text-gray-600">Testimonials</a>
-                <a href="#" className="block py-1 text-gray-600">Documentation</a>
-                <a href="#" className="block py-1 text-gray-600">Blog</a>
-              </div>
-            )}
+            </Link>
+            <Link href="/resources" className="block py-2 text-gray-700 hover:text-gray-900">
+              Resources
+            </Link>
             <Button className="w-full mt-4 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white">
               Contact Sales
             </Button>
