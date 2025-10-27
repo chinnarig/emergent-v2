@@ -1,5 +1,7 @@
+'use client';
+
 import React from 'react';
-import { mockData } from '../data/mockData';
+import { mockData } from '@/data/mockData';
 
 const Stats = () => {
   const { stats } = mockData;
