@@ -114,7 +114,7 @@ const Hero = () => {
                   <div className="w-10 h-10 bg-gradient-to-br from-purple-400 to-blue-400 rounded-full"></div>
                   <div>
                     <div className="text-xs text-gray-500">Active Agent</div>
-                    <div className="text-sm font-semibold">Sarah AI</div>
+                    <div className="text-sm font-semibold">Sarah</div>
                   </div>
                 </div>
               </div>
