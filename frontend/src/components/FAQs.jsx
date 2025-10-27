@@ -1,6 +1,8 @@
+'use client';
+
 import React from 'react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from './ui/accordion';
-import { mockData } from '../data/mockData';
+import { mockData } from '@/data/mockData';
 
 const FAQs = () => {
   const { faqs } = mockData;
