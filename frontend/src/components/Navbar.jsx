@@ -33,15 +33,15 @@ const Navbar = () => {
             <Link href="/integrations" className="text-gray-700 hover:text-gray-900 transition-colors">
               Integrations
             </Link>
-            <Link href="/pricing" className="text-gray-700 hover:text-gray-900 transition-colors">
+            {/* <Link href="/pricing" className="text-gray-700 hover:text-gray-900 transition-colors">
               Pricing
-            </Link>
+            </Link> */}
             <Link href="/help-center" className="text-gray-700 hover:text-gray-900 transition-colors">
               Help Center
             </Link>
-            <Link href="/resources" className="text-gray-700 hover:text-gray-900 transition-colors">
+            {/* <Link href="/resources" className="text-gray-700 hover:text-gray-900 transition-colors">
               Resources
-            </Link>
+            </Link> */}
           </div>
 
           {/* CTA Button */}
