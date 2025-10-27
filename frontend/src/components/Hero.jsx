@@ -49,22 +49,10 @@ const Hero = () => {
                 size="lg" 
                 className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white shadow-lg hover:shadow-xl transition-all duration-300 group"
               >
-                {hero.ctaPrimary}
+                {hero.ctaSecondary}
                 <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Button>
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className="border-2 border-gray-300 hover:border-purple-600 hover:text-purple-600 transition-all duration-300"
-              >
-                {hero.ctaSecondary}
-              </Button>
             </div>
-
-            {/* Disclaimer */}
-            <p className="text-sm text-gray-500">
-              {hero.disclaimer}
-            </p>
           </div>
 
           {/* Right Visual - Dashboard Mockup */}
