@@ -1,7 +1,9 @@
+'use client';
+
 import React from 'react';
 import { Button } from './ui/button';
 import { ArrowRight } from 'lucide-react';
-import { mockData } from '../data/mockData';
+import { mockData } from '@/data/mockData';
 
 const Hero = () => {
   const { hero } = mockData;
