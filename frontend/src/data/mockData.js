@@ -3,13 +3,13 @@ export const mockData = {
     badge: "Our Integrated AI Solutions",
     title: "Enterprise-Ready AI Voice Agents for Automated Phone Calls",
     subtitle: "Create, deploy, and scale human-like voice agents to handle calls and provide 24/7 support, while keeping costs low.",
-    ctaPrimary: "Start Free Trial",
-    ctaSecondary: "Book a Demo",
+    ctaPrimary: "Contact Sales",
+    ctaSecondary: "Request a Demo",
     disclaimer: "No credit card required"
   },
   stats: [
-    { value: "45M+", label: "Calls Processed" },
-    { value: "4M+", label: "Active Users" },
+    { value: "1M+", label: "Calls Processed" },
+    { value: "10K+", label: "Active Users" },
     { value: "+35%", label: "Cost Reduction" },
     { value: "99.9%", label: "Uptime" }
   ],
