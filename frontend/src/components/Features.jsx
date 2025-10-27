@@ -1,6 +1,8 @@
+'use client';
+
 import React from 'react';
 import { Phone, Clock, TrendingUp, DollarSign, Languages, BarChart } from 'lucide-react';
-import { mockData } from '../data/mockData';
+import { mockData } from '@/data/mockData';
 
 const iconMap = {
   Phone: Phone,
