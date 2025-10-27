@@ -27,6 +27,9 @@ const Navbar = () => {
             <Link href="/solutions" className="text-gray-700 hover:text-gray-900 transition-colors">
               Solutions
             </Link>
+            <Link href="/how-it-works" className="text-gray-700 hover:text-gray-900 transition-colors">
+              How It Works
+            </Link>
             <Link href="/integrations" className="text-gray-700 hover:text-gray-900 transition-colors">
               Integrations
             </Link>
