@@ -1,5 +1,4 @@
 {
-  "/page": "app/page.js",
   "/pricing/page": "app/pricing/page.js",
   "/resources/page": "app/resources/page.js",
   "/integrations/page": "app/integrations/page.js",
